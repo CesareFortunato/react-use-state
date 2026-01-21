@@ -14,12 +14,13 @@ function MainContent() {
                 <div className='button-container' key={lang.id}>
                     <Button
                         title={lang.title}
-                        onAccToggle = {() => setActiveID(lang.id)}
+                        onAccToggle = {() => setActiveID(activeID === lang.id ? null : lang.id)}
                         isOpen = {activeID === lang.id}
                         description={lang.description}
                     />
                     <Accordion
-                        description={lang.description} />
+                        description={lang.description}
+                        isOpen = {activeID === lang.id} />
                 </div>
             ))}
         </div>

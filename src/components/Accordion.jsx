@@ -1,9 +1,10 @@
 function Accordion(props) {
   
+    const {description, isOpen} = props;
 
   return (
     <>
-      {/* <p>{props.description}</p> */}
+      {isOpen && <p>{description}</p>}
     </>
   )
 }

@@ -5,13 +5,12 @@ function Button(props) {
 
   return (
     
-    <div>
+   
       <button className="lang-button"
       onClick={onAccToggle}>
         {props.title}
       </button>
-      {isOpen && <p>{description}</p>}
-      </div>
+      
     
   )
 }
