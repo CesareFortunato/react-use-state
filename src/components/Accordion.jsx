@@ -3,9 +3,7 @@ function Accordion(props) {
 
   return (
     <>
-      <button>
-        {props.title}
-      </button>
+      {/* <p>{props.description}</p> */}
     </>
   )
 }
